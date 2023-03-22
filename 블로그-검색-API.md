@@ -64,7 +64,7 @@ curl --location 'http://localhost:8080/v1.0/search/blog?query=%25EB%25A6%25AC%25
 ### response
 
 #### 🙂 success
-```
+```json
 {
     "message": "Success",
     "code": 0,
@@ -97,7 +97,7 @@ curl --location 'http://localhost:8080/v1.0/search/blog?query=%25EB%25A6%25AC%25
 ```
 
 #### ☹️ fail
-```
+```json
 {
     "message": "Exception occurred",
     "code": 99999
