@@ -1,6 +1,8 @@
 # 블로그 검색 API
 
-## Request
+## ▶️   Request
+
+### Info
 ```
 GET /v1.0/search/blog
 HOST: http://localhost:8080
@@ -8,7 +10,7 @@ Content-Type: application/json
 ```
 <br>
 
-### (1) Query param
+### Query param
 |Name|Type|Description|
 |------|---|---|
 |query|String|검색어, UTF-8로 인코딩 필요|
@@ -19,7 +21,7 @@ Content-Type: application/json
 
 <br>
 
-## Response
+## ▶️   Response
 
 ### body
 
@@ -51,7 +53,7 @@ Content-Type: application/json
 
 <br>
 
-## Example
+## ▶️   Example
 
 ### request
 ```
@@ -61,7 +63,7 @@ curl --location 'http://localhost:8080/v1.0/search/blog?query=%25EB%25A6%25AC%25
 
 ### response
 
-#### success
+#### 🙂 success
 ```
 {
     "message": "Success",
@@ -94,7 +96,7 @@ curl --location 'http://localhost:8080/v1.0/search/blog?query=%25EB%25A6%25AC%25
 }
 ```
 
-#### fail
+#### ☹️ fail
 ```
 {
     "message": "Exception occurred",
