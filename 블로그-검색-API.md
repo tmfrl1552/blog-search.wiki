@@ -89,7 +89,7 @@ curl --location 'http://localhost:8080/v1.0/search/blog?query=%25EB%25A6%25AC%25
                 "thumbnail": "https://search3.kakaocdn.net/argon/130x130_85_c/FSOaqjVoE6Y",
                 "datetime": "2023-02-24T06:12:35.000+00:00"
             },
-                                         --- 중략 ---
+                                           ...
         ],
         "is_end": false
     }
