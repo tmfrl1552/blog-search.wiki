@@ -30,7 +30,7 @@ Content-Type: application/json
 |Name|Type|Description|
 |------|---|---|
 |keyword|String|인기 검색어|
-|score|Integer|검색 횟수|
+|score|Long|검색 횟수|
 
 
 <br>
