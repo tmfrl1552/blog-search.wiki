@@ -46,7 +46,7 @@ curl --location 'http://localhost:8080/v1.0/search/popular/keyword'
 ### response
 
 #### 🙂 success
-```
+```json
 {
     "message": "Success",
     "code": 0,
@@ -70,7 +70,7 @@ curl --location 'http://localhost:8080/v1.0/search/popular/keyword'
 ```
 
 #### ☹️ fail
-```
+```json
 {
     "message": "Exception occurred",
     "code": 99999
